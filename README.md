@@ -13,7 +13,7 @@ My participation in this project provide an opportunity to get my hands dirty, r
 ### Links
 
 - Solution URL: [Add solution URL here](https://github.com/fadekocodeit/bento-grid-page.git)
-- Live Site URL: [Add live site URL here](https://fadekocodeit.github.io/recipe-page/)
+- Live Site URL: [Add live site URL here](https://fadekocodeit.github.io/bento-grid-page/)
 
 ## My process
 
